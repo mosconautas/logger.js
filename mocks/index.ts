@@ -1,1 +1,1 @@
-export * from "./logger-mock";
+export * from "./logger.mock";
