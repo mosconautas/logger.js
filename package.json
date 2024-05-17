@@ -29,8 +29,6 @@
         "typescript": "^5.1.6"
     },
     "dependencies": {
-        "@google-cloud/logging": "^11.0.0",
-        "@mosconautas/config": "^0.0.1-alpha.0",
         "@mosconautas/test": "^0.0.1-alpha.1"
     }
 }
